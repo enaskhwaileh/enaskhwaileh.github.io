@@ -1,545 +1,145 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Enas Khwaileh | Ph.D. Candidate in Dataset Discovery &amp; Data Integration | Utrecht University</title>
-
-  <!-- Primary meta ─────────────────────────────────────────────────────────── -->
-  <meta name="description"
-    content="Enas Khwaileh is a Ph.D. Candidate in the Data Intensive Systems group at Utrecht University, specialising in Dataset Discovery, Data Integration, and NLP. Author of peer-reviewed publications at EDBT and IEEE, and supervisor of MSc &amp; BSc students.">
-  <meta name="keywords"
-    content="Enas Khwaileh, Dataset Discovery, Data Integration, Data Lakes, Schema Matching, Natural Language Processing, Machine Learning, Large Language Models, BERT, Semantic Matching, Utrecht University, PhD, Data Science, TABERTA, INTERRA, RACT">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Enas Khwaileh">
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://www.enaskhwaileh.com/">
-
-  <!-- Open Graph / Facebook ────────────────────────────────────────────────── -->
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://www.enaskhwaileh.com/">
-  <meta property="og:title" content="Enas Khwaileh | Ph.D. Candidate in Dataset Discovery &amp; Data Integration">
-  <meta property="og:description"
-    content="Ph.D. Candidate at Utrecht University specialising in Dataset Discovery, Data Integration, and NLP. Peer-reviewed publications at EDBT and IEEE; supervisor of MSc &amp; BSc students.">
+  <meta property="og:title" content="Enas Khwaileh | Research, Data &amp; AI">
+  <meta property="og:description" content="Computer scientist and AI researcher developing intelligent systems for dataset discovery, data integration and language models.">
   <meta property="og:image" content="https://www.enaskhwaileh.com/assets/img/personal.jpeg">
-  <meta property="og:image:width" content="800">
-  <meta property="og:image:height" content="800">
-  <meta property="og:image:alt" content="Enas Khwaileh — Ph.D. Candidate at Utrecht University">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:site_name" content="Enas Khwaileh — Academic Portfolio">
-  <meta property="profile:first_name" content="Enas">
-  <meta property="profile:last_name" content="Khwaileh">
-
-  <!-- Twitter / X Card ─────────────────────────────────────────────────────── -->
+  <meta property="og:image:alt" content="Portrait of Enas Khwaileh">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://www.enaskhwaileh.com/">
-  <meta name="twitter:title" content="Enas Khwaileh | Ph.D. Candidate in Dataset Discovery &amp; Data Integration">
-  <meta name="twitter:description"
-    content="Ph.D. Candidate at Utrecht University specialising in Dataset Discovery, Data Integration, and NLP. Published at EDBT and IEEE.">
+  <meta name="twitter:title" content="Enas Khwaileh | Research, Data &amp; AI">
+  <meta name="twitter:description" content="Computer scientist and AI researcher developing intelligent systems for dataset discovery, data integration and language models.">
   <meta name="twitter:image" content="https://www.enaskhwaileh.com/assets/img/personal.jpeg">
-  <meta name="twitter:image:alt" content="Enas Khwaileh — Ph.D. Candidate at Utrecht University">
-
-  <!-- JSON-LD Structured Data (Person) ─────────────────────────────────────── -->
+  <link rel="icon" href="assets/img/favicon.png">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Enas Khwaileh",
-    "givenName": "Enas",
-    "familyName": "Khwaileh",
-    "url": "https://www.enaskhwaileh.com/",
-    "image": "https://www.enaskhwaileh.com/assets/img/personal.jpeg",
-    "email": "e.t.k.khwaileh@uu.nl",
-    "jobTitle": "Ph.D. Candidate",
-    "description": "Ph.D. Candidate in the Data Intensive Systems group at Utrecht University, specialising in Dataset Discovery, Data Integration, and Natural Language Processing.",
-    "affiliation": {
-      "@type": "CollegeOrUniversity",
-      "name": "Utrecht University",
-      "url": "https://www.uu.nl"
-    },
-    "worksFor": {
-      "@type": "ResearchOrganization",
-      "name": "Data Intensive Systems Group, Utrecht University",
-      "url": "https://www.uu.nl/en/research/data-intensive-systems"
-    },
-    "sameAs": [
-      "https://www.linkedin.com/in/enaskhwaileh/",
-      "https://scholar.google.com/citations?user=O00YcPEAAAAJ&hl=en",
-      "https://huggingface.co/EnasKhwaileh",
-      "https://www.uu.nl/staff/ETKKhwaileh"
-    ],
-    "knowsAbout": [
-      "Dataset Discovery",
-      "Data Integration",
-      "Data Lakes",
-      "Schema Matching",
-      "Natural Language Processing",
-      "Machine Learning",
-      "Large Language Models",
-      "Semantic Matching",
-      "Database Federations"
-    ],
-    "hasCredential": {
-      "@type": "EducationalOccupationalCredential",
-      "credentialCategory": "Ph.D. Candidate",
-      "recognizedBy": {
-        "@type": "CollegeOrUniversity",
-        "name": "Utrecht University"
-      }
-    }
-  }
+  {"@context":"https://schema.org","@type":"Person","name":"Enas Khwaileh","url":"https://www.enaskhwaileh.com/","image":"https://www.enaskhwaileh.com/assets/img/personal.jpeg","jobTitle":"Computer scientist and AI researcher","sameAs":["https://www.linkedin.com/in/enaskhwaileh/","https://github.com/enaskhwaileh","https://huggingface.co/EnasKhwaileh","https://scholar.google.com/citations?user=O00YcPEAAAAJ&hl=en"]}
   </script>
-
-  <!-- Favicons ─────────────────────────────────────────────────────────────── -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Google Fonts -->
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
-    rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
-
+  <meta name="description" content="Enas Khwaileh — computer science researcher working across data discovery, relational AI, machine learning and natural language processing.">
+  <meta name="theme-color" content="#191744">
+  <title>Enas Khwaileh | Research, Data & AI</title>
+  <link rel="stylesheet" href="assets/portfolio-v2/style.css">
 </head>
-
 <body>
-
-
-  <!-- ======= Enas  ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center">
-    <div class="container" data-aos="zoom-in" data-aos-delay="100">
-      <h1>Enas Khwaileh</h1>
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/enaskhwaileh/" target="_blank" class="linkedin">LinkedIn</i></a>
-        <a href="mailto:e.t.k.khwaileh@uu.nl" class="gmail">Mail</a>
-        <a href="https://scholar.google.com/citations?user=O00YcPEAAAAJ&hl=en" target="_blank">Google Scholar</a>
-        <a href="https://huggingface.co/EnasKhwaileh" target="_blank">HuggingFace</a>
-        <a href="https://github.com/enaskhwaileh" target="_blank">GitHub</a>
-        <a href="#" id="open-cv-generator" class="cv-generator-trigger">Generate CV</a>
-      </div>
-      <p style="height: 8em; overflow: hidden;">I'm <span class="typed"
-          data-typed-items="a Ph.D. Candidate in Data Intensive Systems group at Utrecht University. Working in Dataset Discovery and Integration. Supervising Data Science and Applied Data Science master students affiliated with Utrecht University. Teaching Research methods in computer science for master students in Database and Supervising bachelor students for introductory course in computer science."></span>
-      </p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav-shell">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="Enas Khwaileh home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Enas <b>Khwaileh</b></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navlinks">Menu <span aria-hidden="true">☰</span></button>
+    <div class="navlinks" id="navlinks">
+      <a href="#research">Research</a><a href="#publications">Publications</a><a href="#software">Software</a><a href="#journey">Journey</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a>
     </div>
-  </section><!-- End  -->
-
-  <main id="main">
-
-
-
-
-    <!-- ======= Current Work section ======= -->
-    <section id="funding" class="resume">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Working status: </h2>
-        </div>
-
-              <div class="resume-item pb-0">
-              <h4><a target="_blank">Building the Dataset Discovery system</a></h4>
-              <h4></h4>
-              <h5>In Progress</h5>
-              <p><em>The goal is to design a one end-to-end dataset discovery system by dedicating the work I've done through my PhD journey \^^/ </em></p>
-              <ul>
-                <li>Supervised by Yannis Velegrakis and Albert Ghatt</li>
-              </ul>
-            </div>
-
-
-            <div class="resume-item pb-0">
-              <h4><a target="_blank">Intention Grounding for Dataset Discovery</a></h4>
-              <h4></h4>
-              <h5>Submitted 2026</h5>
-              <p><em>What is an intention, and how can we find useful datasets for a specific user intention?</em></p>
-              <ul>
-                <li>Supervised by Yannis Velegrakis and Albert Ghatt</li>
-              </ul>
-            </div>
-
-            <div class="resume-item pb-0">
-              <h4><a href="https://openproceedings.org/2027/conf/edbt/paper_06.pdf" target="_blank">TABERTA:</a> A Language Model for
-                Dataset Discovery</h4>
-              <h4></h4>
-              <h5>Published EDBT 2027</h5>
-
-              <ul>
-                <li> In collaboration with <a href="https://leotraeg.github.io/me/" target="_blank">Leonard Traeger</a>,
-                  University of Maryland , Baltimore County (USA) and Kolon University and
-                  under supervision of Yannis Velegrakis and Albert Gatt</li>
-              </ul>
-            </div>
-
-            <div class="resume-item pb-0">
-              <h4><a href="https://www.semanticscholar.org/paper/RACT%3A-Retrieval-Augmented-Column-Table-Learning-and-Traeger-Khwaileh/aa08fca1b950648bc09718be2f62001937ab7b1c" target="_blank"> </a>RACT: Retrieval Augmented
-                Column-Table Learning and Prediction for Multi-Table Schema Matching</h4>
-              <h4></h4>
-              <h5>Published Bigdata 2026</h5>
-
-              <ul>
-                <li> Collaborated with<a href="https://leotraeg.github.io/me/" target="_blank">Leonard Traeger</a>,
-                  University of Maryland, Baltimore County (USA) and Kolon University and under
-                  supervision of Andreas Behrend and  George Karabatis</li>
-              </ul>
-            </div>
-
-
-            <div class="resume-item pb-0">
-              <h4><a href="https://openproceedings.org/2024/conf/edbt/tutorial-3.pdf" target="_blank">Dataset Discovery Using Semantic
-                  Matching</a></h4>
-              <h5><a href="https://openproceedings.org/2025/conf/edbt/paper-198.pdf"> Published work in EDBT 2025
-                  Prcoeedings</a></h5>
-
-              <p><em>How can we retrieve dataset using semantical matching, between an input NL query and structured dataset?
-
-                    <ul>
-                      <li>Under the supervision of Yannis Velegrakis </li>
-                    </ul>
-            </div>
-
-            <!-- <div class="resume-item pb-0">
-              <h4><a href="https://www.uu.nl/staff/ETKKhwaileh" target="_blank"></a> Understanding Hallucinations in
-                Large Language</h4>
-              <h4></h4>
-              <h5>Submttited IEEE 2025</h5> -->
-
-              <!-- <ul>
-                <li> In collaboration with University of Dubai <a href="https://ud.ac.ae/ud_members/dr-amjad-gawanmeh/"
-                    target="_blank"> Dr.Amjad Gawanmeh</a> </li>
-              </ul>
-            </div> -->
-
-          </div>
-        </div>
-
-      </div>
-    </section>
-    <!-- End current work Section -->
-
-
-    <!-- ======= Publication Section ======= -->
-    <section id="research" class="portfolio section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Publications</h2>
-
-        </div>
-
-        <div class="row">
-          <p>(2027/1) TABERTA: A Language Model for Dataset Discovery
-            <b>Khwaileh, Enas</b>; Velegrakis, Yannis; Albert Gatt ©️ 2027 Copyright held by the owner/author(s).
-            Published in Proceedings of the 30th International Conference on Extending Database Technology (EDBT),
-            6th April-9th April, 2027, ISBN 978-3-89318-106-3 on OpenProceedings.org. Distribution of this paper is
-            permitted under the terms of the Creative Commons license CC-by-nc-nd 4.0.
-            <a href="https://edbticdt2027.github.io/?contents=accepted-papers-research-track.html#:~:text=TABERTA:%20A%20Language%20Model%20for%20Dataset%20Discovery"
-              target="_blank">https://openproceedings.org/2027/conf/edbt/paper-978.pdf</a>
-          </p>
-        </div>
-
-        <div class="row">
-          <p>(2025/3) Dataset Discovery using Semantic Matching
-            <b>Khwaileh, Enas</b>; Velegrakis, Yannis ©️ 2025 Copyright held by the owner/author(s). Published in
-            Proceedings of the 28th International Conference on Extending Database Technology (EDBT),
-            25th March-28th March, 2025, ISBN 978-3-89318-099-8 on OpenProceedings.org. Distribution of this paper is
-            permitted under the terms of the Creative Commons license CC-by-nc-nd 4.0.
-            <a href="https://openproceedings.org/2025/conf/edbt/paper-198.pdf"
-              target="_blank">https://openproceedings.org/2025/conf/edbt/paper-198.pdf</a>
-          </p>
-        </div>
-
-
-
-        <div class="row">
-          <p>(2020/8) An Optimized Dynamic Trickle Algorithm for Media Technology
-            <b>Khwaileh, Enas</b>; Muneer Bani Yassein, Omar Al Zoubi. International Journal on Communications Antenna
-            and Propagation.
-            <a href="https://www.researchgate.net/publication/346112266_An_Optimized_Dynamic_Trickle_Algorithm_for_Media_Technology"
-              target="_blank">DOI: 10.15866/irecap.v10i4.193</a>
-          </p>
-        </div>
-
-
-        <div class="row">
-          <p>(2020/01/01) Question to Question Similarity Analysis Using Morphological, Syntactic, Semantic, and Lexical
-            Features
-            <b>Khwaileh, Enas</b>; Mahmoud M Hammad, Mohammad Al-Smadi, Qanita Bani Baker, Nour Al-khdour, Mutaz Bni
-            Younes,. Journal of Universal Computer Science, vol. 26, no. 6 (2020), 671-697
-            <a href="https://d1wqtxts1xzle7.cloudfront.net/75075706/pdf-libre.pdf?1637757743=&response-content-disposition=inline%3B+filename%3DQuestion_to_Question_Similarity_Analysis.pdf&Expires=1728752977&Signature=anAfjB0XGtniVYMvcmdvCSLisGAz6ZcxJBbUUaslmxke9KSC1VQO8wckYKhbuWSAP7kUmve5E0aQR1~-wB8LR9mQkJoU9Tk~9KsFk2BYJheNbRCc5U2BljsqYe3BcSKKoTDiVGnfjSobWucmONJkSElEBI6iXRN5GqCC9X41RqX1in53p6GZs2jXf7tqzI7JZAun209YybM95LgFRG-v~-szvJDjpCnsDs4HGlzbz~hyMbEYCaRQRAVLxNB3wkkmfh08weIwgXj6S9m7J~XevfZCbytSvpswK-e-lV7wOfowXqbVzEyNbw3KHbQE5AFUdFwzpE5xLvP1n3mBRTFvqg__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA"
-              target="_blank"></a>
-          </p>
-        </div>
-        <div class="row">
-          <p>(2020/12) ELMo-NB at SemEval-2020 Task 7: Assessing Sense of Humor in EditedNews Headlines Using ELMo and
-            NB.
-            <b>Khwaileh, Enas</b>; Muntaha A Al-As’ad. Proceedings of the Fourteenth Workshop on Semantic Evaluation
-            1001-1007.
-            <a href="https://doi.org/10.1109/CSCE60160.2023.00160"
-              target="_blank">DOI:10.18653/v1/2020.semeval-1.130</a>
-          </p>
-        </div>
-        <div class="row">
-          <p>(2019/11/3) Question to Question Similarity Analysis using Morphological, Syntactic, Semantic, and Lexical
-            Features
-            <b>Khwaileh, Enas</b>; Muntaha Al-Asa'd, Nour Al-Khdour, Mutaz Bni Younes, Mahmoud Hammad, AL-Smadi
-            Mohammad. 2019 IEEE/ACS 16th International Conference on Computer Systems and Applications (AICCSA)
-            <a href="https://ieeexplore.ieee.org/abstract/document/9035248"
-              target="_blank">DOI:10.1109/AICCSA47632.2019.9035248</a>
-          </p>
-        </div>
-      </div>
-
-    </section><!-- End publication Section -->
-
-
-
-
-    <!-- ======= Teaching Section ======= -->
-    <section id="teaching" class="resume">
-
-      <div class="container" data-aos="fade-up" style="text-align: left;">
-        <div class="section-title">
-          <h2>Teaching </h2>
-        </div>
-        <div class="section-title" style="text-align: left;">
-          <div class="row">
-             <p><strong>Block 4 2025/2026:</strong> Supervising applied data science master students on their thesis in <a
-                href="https://www.uu.nl/en/masters/applied-data-science"> The Applied Data Science one year masters
-                course </a> </p>
-            <p><strong>Block 3 2025/2026:</strong> Teaching Supervisor for the <a
-                href="https://elearning.ubc.uu.nl/course/index.php?categoryid=4&lang=nl#:~:text=Introduction%20to%20Research%20Data%20Management%2C%202023%2D2024%20P3,the%20workshop)%2C%20and%20query%20relational%20or%20linked%20data.">
-                Database Course (Second year students)</a> </p>
-            <p><strong>Block 2 2025/2026:</strong> Supervising  students to start and finalise their projects in
-              course <a
-                href="https://osiris-student.uu.nl/onderwijscatalogus/extern/cursus?cursuscode=WISB356&taal=en&collegejaar=2022">Introductory
-                Projects for first year bachelor computer science students </a> </p>
-            <p><strong>Block 4 2024/2025:</strong> Supervising applied data science master students on their thesis in <a
-                href="https://www.uu.nl/en/masters/applied-data-science"> The Applied Data Science one year masters
-                course </a> </p>
-            <p><strong>Block 3 2024/2025:</strong> Teaching Supervisor for the <a
-                href="https://elearning.ubc.uu.nl/course/index.php?categoryid=4&lang=nl#:~:text=Introduction%20to%20Research%20Data%20Management%2C%202023%2D2024%20P3,the%20workshop)%2C%20and%20query%20relational%20or%20linked%20data.">
-                Database Course (Second year students)</a> </p>
-            <p><strong>Block 2 2024/2025:</strong> Supervising 20 students to start and finalise their projects in
-              course <a
-                href="https://osiris-student.uu.nl/onderwijscatalogus/extern/cursus?cursuscode=WISB356&taal=en&collegejaar=2022">Introductory
-                Projects for first year bachelor computer science students </a> </p>
-          </div>
-          <div class="row">
-            <p><strong>Block 4 2023/2024:</strong> Supervised 3 master students on their thesis in <a
-                href="https://www.uu.nl/en/masters/applied-data-science"> The Applied Data Science one year masters
-                course </a> </p>
-            <p><strong>Block 3 2023/2024:</strong> Teaching Supervisor for the <a
-                href="https://elearning.ubc.uu.nl/course/index.php?categoryid=4&lang=nl#:~:text=Introduction%20to%20Research%20Data%20Management%2C%202023%2D2024%20P3,the%20workshop)%2C%20and%20query%20relational%20or%20linked%20data.">
-                Database Course (Second year students)</a> </p>
-            <p><strong>Block 2 2023/2024:</strong> Supervising 20 students to start and finalise their projects in
-              course <a
-                href="https://osiris-student.uu.nl/onderwijscatalogus/extern/cursus?cursuscode=WISB356&taal=en&collegejaar=2022">Introductory
-                Projects for first year bachelor computer science students </a> </p>
-            <p><strong> Block 1 2023/2024:</strong> Teaching assitant for <a href="https://infomdwr.nl">Data Wrangling
-                (Applied Data Science Masters Students) </a></p>
-          </div>
-          <div class="row">
-            <p><strong>Block 4 2022/2023:</strong> Supervised 3 master students on their thesis in <a
-                href="https://www.uu.nl/en/masters/applied-data-science"> The Applied Data Science one year masters
-                course </a> </p>
-            <p><strong>Block 3 2022/2023:</strong> Teaching Supervisor for the <a
-                href="https://elearning.ubc.uu.nl/course/index.php?categoryid=4&lang=nl#:~:text=Introduction%20to%20Research%20Data%20Management%2C%202023%2D2024%20P3,the%20workshop)%2C%20and%20query%20relational%20or%20linked%20data.">
-                Database Course (Second year students)</a> </p>
-            <p><strong>Block 2 2022/2023:</strong> Supervising 20 students to start and finalise their projects in
-              course <a
-                href="https://osiris-student.uu.nl/onderwijscatalogus/extern/cursus?cursuscode=WISB356&taal=en&collegejaar=2022">Introductory
-                Projects for first year bachelor computer science students </a> </p>
-            <p><strong>Block 1 2022/2023:</strong> Teaching assitant for <a href="https://infomdwr.nl">Data Wrangling
-                (Applied Data Science Masters Students) </a></p>
-          </div>
-          <div class="row">
-            <p><strong>Block 4 2021/2022:</strong> Supervised 3 master students on their thesis in <a
-                href="https://www.uu.nl/en/masters/applied-data-science"> The Applied Data Science one year masters
-                course </a> </p>
-            <p><strong>Block 3 2021/2022:</strong> Teaching Supervisor for the <a
-                href="https://elearning.ubc.uu.nl/course/index.php?categoryid=4&lang=nl#:~:text=Introduction%20to%20Research%20Data%20Management%2C%202023%2D2024%20P3,the%20workshop)%2C%20and%20query%20relational%20or%20linked%20data.">
-                Database Course (Second year students)</a> </p>
-            <p><strong>Block 2 2021/2022:</strong> Supervising 20 students to start and finalise their games in course
-              <a href="https://www.uu.nl/en/masters/game-and-media-technology">Game Technology for first year bachelor
-                computer science students </a>
-            </p>
-            <p><strong>Block 1 2021/2022:</strong> Teaching assitant for <a href="https://infomdwr.nl">Data Wrangling
-                (Applied Data Science Masters Students) </a></p>
-          </div>
-        </div>
-        <!-- meetergo widget start -->
-        <!--<div id="meetergoId" style="min-width:330px;height:620px" class="meetergo-iframe" link="https://my.meetergo.com/leotraeg/is420"></div><script src="https://cdn.jsdelivr.net/gh/meetergo/meetergo-integration/dist/esbuild/browser.js"></script>
-                --><!-- meetergo widget end -->
-      </div>
-    </section>
-    <!-- End Teaching Section -->
-
-
-
-    <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Skills</h2>
-          <p>Empowering Seamless Data Exploration and Integration for Smarter Solutions </p>
-        </div>
-        <div class="row skills-content" style="text-align: center;">
-          <div class="col-lg-12">
-            <div class="progress">
-              <span class="skill">Deep and Machine learning with Python (numpy, pandas, pyplot, sklearn,
-                TensorFlow)</span>
-              <!-- <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-              </div> -->
-            </div>
-          </div>
-          <div class="col-lg-12">
-            <div class="progress">
-              <span class="skill">Natural Language Processing and Database Federations (GPT, S-BERT, BERT)</span>
-              <!--   <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-              </div> -->
-            </div>
-          </div>
-          <div class="col-lg-12">
-
-            <div class="progress">
-              <span class="skill">Frontend (HTML, CSS, JavaScript)</span>
-              <!--  <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div> -->
-            </div>
-          </div>
-          <div class="col-lg-12">
-
-            <div class="progress">
-              <span class="skill">DBMS (RDBMS (Oracle Databse, PostgreSQL), NoSQL(MongoDB), Graph Database (Neo4j),
-                Vectors Database (PGVector, Qdrant, Chroma))</span>
-              <!--   <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
-              </div> -->
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- End Skills Section -->
-
-    <!-- ======= Mobile nav toggle button ======= -->
-    <!-- <button type="button" class="mobile-nav-toggle d-xl-none"><i class="bi bi-list mobile-nav-toggle"></i></button> -->
-    <i class="bi bi-list mobile-nav-toggle d-lg-none"></i>
-    <!-- ======= Header ======= -->
-    <header id="header" class="d-flex flex-column justify-content-center">
-
-      <nav id="navbar" class="navbar nav-menu">
-        <ul>
-          <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-          <li><a href="#projects" class="nav-link scrollto"><i class="bx bx-folder"></i> <span>Projects</span></a></li>
-          <li><a href="#funding" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Research</span></a>
-          </li>
-          <li><a href="#research" class="nav-link scrollto"><i class="bx bx-book-content"></i>
-              <span>Publications</span></a></li>
-          <li><a href="#teaching" class="nav-link scrollto"><i class="bx bx-calendar-week"></i><span>Teaching</span></a>
-          </li>
-          <li><a href="#skills" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Skills</span></a></li>
-        </ul>
-      </nav><!-- .nav-menu -->
-
-    </header><!-- End Header -->
-
-  </main><!-- End #main -->
-
-  <div class="modal fade" id="cv-modal" tabindex="-1" aria-labelledby="cv-modal-label" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
-      <div class="modal-content cv-modal-content">
-        <div class="modal-header cv-modal-header">
-          <h5 class="modal-title cv-modal-title" id="cv-modal-label">
-            <i class="bi bi-file-earmark-pdf"></i>
-            <span>Generate CV as PDF</span>
-          </h5>
-          <button type="button" class="btn-close cv-modal-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <div class="modal-body cv-modal-body">
-          <label class="cv-photo-option" for="cv-include-photo">
-            <span class="cv-photo-toggle">
-              <input type="checkbox" id="cv-include-photo" value="photo">
-              <i class="bi bi-camera-fill"></i>
-              <span>Include profile photo in header</span>
-            </span>
-          </label>
-          <p class="cv-modal-copy">Choose the sections to include in your PDF:</p>
-          <div class="cv-modal-options">
-            <label class="cv-option">
-              <input type="checkbox" value="profile" checked>
-              <span class="cv-option-content"><i class="bi bi-person"></i><span>Profile</span></span>
-            </label>
-            <label class="cv-option">
-              <input type="checkbox" value="skills" checked>
-              <span class="cv-option-content"><i class="bi bi-code-slash"></i><span>Professional Skills</span></span>
-            </label>
-            <label class="cv-option">
-              <input type="checkbox" value="research" checked>
-              <span class="cv-option-content"><i class="bi bi-briefcase-fill"></i><span>Current Research</span></span>
-            </label>
-            <label class="cv-option">
-              <input type="checkbox" value="publications" checked>
-              <span class="cv-option-content"><i class="bi bi-journal-text"></i><span>Publications</span></span>
-            </label>
-            <label class="cv-option">
-              <input type="checkbox" value="projects" checked>
-              <span class="cv-option-content"><i class="bi bi-rocket-takeoff-fill"></i><span>Projects</span></span>
-            </label>
-            <label class="cv-option">
-              <input type="checkbox" value="teaching" checked>
-              <span class="cv-option-content"><i class="bi bi-mortarboard-fill"></i><span>Teaching</span></span>
-            </label>
-          </div>
-        </div>
-        <div class="modal-footer cv-modal-footer">
-          <button type="button" class="btn cv-modal-cancel" data-bs-dismiss="modal">Cancel</button>
-          <button type="button" class="btn cv-modal-download" id="cv-generate-btn" onclick="generateCV()">
-            <i class="bi bi-download"></i>
-            <span>Download PDF</span>
-          </button>
-        </div>
-      </div>
+    <button class="nav-cv" data-cv>CV</button>
+  </nav>
+</header>
+<main id="main">
+<section class="hero" id="home">
+  <div class="hero-inner wrap">
+    <div class="hero-copy">
+      <p class="availability"><span></span> Open to research & AI opportunities</p>
+      <h1>Enas <em>Khwaileh</em></h1>
+      <p class="role">Computer scientist · AI & data researcher</p>
+      <h2>From finding data to understanding what makes it useful.</h2>
+      <p class="hero-description">I build intelligent systems for dataset discovery, data integration and language models. My doctoral research at Utrecht University connects semantic, structural and intention-aware approaches to data.</p>
+      <div class="hero-actions"><a class="button primary" href="#research">Explore my research</a><button class="button secondary" data-cv>View CV</button></div>
+      <div class="socials"><a href="https://www.linkedin.com/in/enaskhwaileh/" target="_blank" rel="noopener">LinkedIn</a><a href="https://scholar.google.com/citations?user=O00YcPEAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="https://github.com/enaskhwaileh" target="_blank" rel="noopener">GitHub</a><a href="https://huggingface.co/EnasKhwaileh" target="_blank" rel="noopener">Hugging Face</a></div>
+    </div>
+    <div class="portrait-composition">
+      <canvas id="orbit" aria-hidden="true"></canvas>
+      <div class="portrait-ring"><div class="portrait-mask"><img src="assets/img/personal.jpeg" alt="Portrait of Enas Khwaileh"></div></div>
+      <span class="orbit-word past-word">PAST</span><span class="orbit-word present-word">PRESENT</span><span class="orbit-word future-word">FUTURE</span>
+      
+      <button class="motion-control" id="motion" type="button" aria-label="Pause geometric animation">Pause motion</button>
     </div>
   </div>
+  <div class="hero-bottom wrap"><span>Based in Utrecht, the Netherlands</span><a href="#contact">Research collaborations & opportunities ↗</a></div>
+</section>
 
-
-  <div id="preloader"></div>
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/cv-generator.js"></script>
-
-</body>
-
-</html>
+<section class="updates wrap" aria-label="Recent updates">
+  <h2>Recent updates</h2>
+  <div class="updates-grid">
+    <article><time datetime="2026-12">Dec 2026</time><p><a href="https://bigdataieee.org/BigData2026/program/schedule/" target="_blank" rel="noopener">RACT at IEEE Big Data 2026</a><br><span>Relational schema matching</span></p></article>
+    <article><time datetime="2026-10">Oct 2026</time><p>Doctoral thesis submitted<br><span>Utrecht University</span></p></article>
+    <article><time datetime="2027">EDBT 2027</time><p><a href="https://edbticdt2027.github.io/?contents=accepted-papers-research-track.html" target="_blank" rel="noopener">TABERTA accepted</a><br><span>Research track · Lille, France</span></p></article>
+  </div>
+</section>
+<section class="research section" id="research">
+  <div class="wrap">
+    <div class="section-head dark-head"><div><h2>Selected <em>research.</em></h2></div><p>My work connects three questions: how to represent structured data, how to integrate heterogeneous schemas, and how to identify datasets that support a person’s intention.</p></div>
+    <div class="research-grid">
+      <article class="research-card feature"><div class="research-top"><span class="research-tag">Structure-aware retrieval</span><span class="hex-icon" aria-hidden="true">T</span></div><div class="research-art table-art" aria-hidden="true"><div class="art-table a"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-bridge"></div><div class="art-table b"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="art-token">T</span></div><h3>TABERTA</h3><p>Table representations fine-tuned for dataset discovery, using schema and content views to bridge natural-language queries and structured data.</p><details class="project-detail"><summary>Research approach</summary><p>Structure-aware table representations, retrieval-oriented fine-tuning, and an offline-to-online retrieval pipeline.</p></details><div class="research-bottom"><span>EDBT 2027 · Accepted</span><a href="https://huggingface.co/EnasKhwaileh/TABERTA" target="_blank" rel="noopener">Model</a><a href="https://edbticdt2027.github.io/?contents=accepted-papers-research-track.html" target="_blank" rel="noopener">Acceptance list</a></div></article>
+      <article class="research-card"><div class="research-top"><span class="research-tag">Intention-aware AI</span><span class="hex-icon" aria-hidden="true">I</span></div><div class="research-art intention-art" aria-hidden="true"><span></span><span></span><span></span><strong>ι</strong></div><h3>Intention grounding</h3><p>Going beyond relevance: retrieving datasets that provide the evidence needed to execute a user’s intended analysis.</p><details class="project-detail"><summary>Research approach</summary><p>Interpret the query’s intention, ground it in an analysis procedure, and rank candidate tables by evidence of usefulness.</p></details><div class="research-bottom"><span>Thesis research · 2026</span></div></article>
+      <article class="research-card"><div class="research-top"><span class="research-tag">Relational AI</span><span class="hex-icon" aria-hidden="true">R</span></div><div class="research-art graph-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b><b></b><b></b></div><h3>RACT</h3><p>Self-supervised candidate table retrieval for matching columns across differently normalized relational schemas.</p><details class="project-detail"><summary>Research approach</summary><p>Use referential schema graphs and augmented column contexts to predict relevant host tables before fine-grained column matching.</p></details><div class="research-bottom"><span>IEEE Big Data 2026</span><a href="https://github.com/leotraeg/RACT" target="_blank" rel="noopener">Code</a><a href="https://arxiv.org/abs/2606.07843" target="_blank" rel="noopener">Preprint</a></div></article>
+    </div>
+    <div class="research-continuation"><div><span class="continuation-icon" aria-hidden="true"></span><div><h3>Dataset Discovery using Semantic Matching</h3><p>EDBT 2025 · Connecting natural-language queries with structured datasets.</p></div></div><a href="https://openproceedings.org/2025/conf/edbt/paper-198.pdf" target="_blank" rel="noopener">Read paper</a></div>
+    <div class="research-continuation"><div><span class="continuation-icon open" aria-hidden="true"></span><div><h3>End-to-end dataset discovery</h3><p>In progress · Bringing semantic matching, table retrieval and intention grounding into one system.</p></div></div><span class="inprogress">In development</span></div>
+  </div>
+</section>
+<section class="section publications wrap" id="publications">
+  <div class="section-head"><div><h2>Publications<span class="gold-period">.</span></h2></div><p>From early work on language and communication to modern research on data discovery and relational AI.</p></div>
+  <div class="publication-toolbar">
+    <div class="filters" aria-label="Filter publications"><button class="filter active" data-filter="all" aria-pressed="true">All work</button><button class="filter" data-filter="data" aria-pressed="false">Data & AI</button><button class="filter" data-filter="early" aria-pressed="false">Early research</button></div>
+    <label class="search"><span aria-hidden="true">⌕</span><input id="pub-search" type="search" placeholder="Title, author, year…" aria-label="Search publications"></label>
+  </div>
+  <div class="publication-list" id="publication-list">
+    <article class="pub" data-category="data"><div class="pub-year">2027</div><div><p class="pub-venue">EDBT · Accepted paper</p><h3>TABERTA: A Language Model for Dataset Discovery</h3><p class="pub-authors"><strong>Enas Khwaileh</strong>, Leonard Traeger, Albert Gatt, Yannis Velegrakis</p><p class="pub-summary">Structure-aware language modelling for dataset retrieval, combining table representations and retrieval-oriented fine-tuning.</p></div><div class="pub-links"><a href="https://edbticdt2027.github.io/?contents=accepted-papers-research-track.html" target="_blank" rel="noopener">Accepted</a><a href="https://huggingface.co/EnasKhwaileh/TABERTA" target="_blank" rel="noopener">Model</a><button type="button" class="copy-citation" data-source="https://edbticdt2027.github.io/?contents=accepted-papers-research-track.html">Copy reference</button></div></article>
+    <article class="pub" data-category="data"><div class="pub-year">2026</div><div><p class="pub-venue">arXiv preprint · IEEE Big Data 2026 presentation</p><h3>RACT: Retrieval Augmented Column-Table Learning and Prediction for Multi-Table Schema Matching</h3><p class="pub-authors">Leonard Traeger, <strong>Enas Khwaileh</strong>, Andreas Behrend, George Karabatis</p><p class="pub-summary">Self-supervised table retrieval using referential schema context to restrict column matching across relational schemas.</p></div><div class="pub-links"><a href="https://arxiv.org/abs/2606.07843" target="_blank" rel="noopener">Preprint</a><a href="https://github.com/leotraeg/RACT" target="_blank" rel="noopener">Code</a><button type="button" class="copy-citation" data-source="https://arxiv.org/abs/2606.07843">Copy reference</button></div></article>
+    <article class="pub" data-category="data"><div class="pub-year">2025</div><div><p class="pub-venue">EDBT · Conference proceedings</p><h3>Dataset Discovery using Semantic Matching</h3><p class="pub-authors"><strong>Enas Khwaileh</strong>, Yannis Velegrakis</p><p class="pub-summary">Semantic field-level matching and clustering for discovering structured datasets from natural-language queries.</p></div><div class="pub-links"><a href="https://openproceedings.org/2025/conf/edbt/paper-198.pdf" target="_blank" rel="noopener">Paper</a><button type="button" class="copy-citation" data-source="https://openproceedings.org/2025/conf/edbt/paper-198.pdf">Copy reference</button></div></article>
+    <article class="pub" data-category="early"><div class="pub-year">2020</div><div><p class="pub-venue">International Journal on Communications Antenna and Propagation</p><h3>An Optimized Dynamic Trickle Algorithm for Media Technology</h3><p class="pub-authors">Muneer Bani Yassein, <strong>Enas Khwaileh</strong>, Omar Al Zoubi</p><p class="pub-summary">An optimized dynamic Trickle algorithm for multimedia communication in Internet of Things environments.</p></div><div class="pub-links"><a href="https://doi.org/10.15866/irecap.v10i4.193" target="_blank" rel="noopener">DOI</a><button type="button" class="copy-citation" data-source="https://doi.org/10.15866/irecap.v10i4.193">Copy reference</button></div></article>
+    <article class="pub" data-category="early"><div class="pub-year">2020</div><div><p class="pub-venue">Journal of Universal Computer Science · Vol. 26, no. 6</p><h3>Question to Question Similarity Analysis Using Morphological, Syntactic, Semantic, and Lexical Features</h3><p class="pub-authors">Mahmoud M. Hammad, Mohammad Al-Smadi, Qanita Bani Baker, Muntaha Al-Asa&#x27;d, Nour Al-Khdour, Mutaz Bni Younes, <strong>Enas Khwaileh</strong></p><p class="pub-summary">Arabic question similarity through morphological, syntactic, semantic and lexical feature representations.</p></div><div class="pub-links"><a href="https://jucs.org/jucs_26_6/question_to_question_similarity.html" target="_blank" rel="noopener">Article</a><button type="button" class="copy-citation" data-source="https://jucs.org/jucs_26_6/question_to_question_similarity.html">Copy reference</button></div></article>
+    <article class="pub" data-category="early"><div class="pub-year">2020</div><div><p class="pub-venue">SemEval · Task 7</p><h3>ELMo-NB at SemEval-2020 Task 7: Assessing Sense of Humor in Edited News Headlines Using ELMo and NB</h3><p class="pub-authors"><strong>Enas Khwaileh</strong>, Muntaha A. Al-As’ad</p><p class="pub-summary">A combination of ELMo representations and Naïve Bayes for assessing humour in edited news headlines.</p></div><div class="pub-links"><a href="https://aclanthology.org/2020.semeval-1.130/" target="_blank" rel="noopener">Paper</a><button type="button" class="copy-citation" data-source="https://aclanthology.org/2020.semeval-1.130/">Copy reference</button></div></article>
+    <article class="pub" data-category="early"><div class="pub-year">2019</div><div><p class="pub-venue">IEEE/ACS AICCSA · Conference proceedings</p><h3>Question to Question Similarity Analysis using Morphological, Syntactic, Semantic, and Lexical Features</h3><p class="pub-authors">Muntaha Al-Asa&#x27;d, Nour Al-Khdour, Mutaz Bni Younes, <strong>Enas Khwaileh</strong>, Mahmoud Hammad, Mohammad Al-Smadi</p><p class="pub-summary">Feature-based semantic similarity detection for Arabic questions.</p></div><div class="pub-links"><a href="https://doi.org/10.1109/AICCSA47632.2019.9035248" target="_blank" rel="noopener">DOI</a><button type="button" class="copy-citation" data-source="https://doi.org/10.1109/AICCSA47632.2019.9035248">Copy reference</button></div></article>
+  </div>
+  <p id="empty-results" hidden>No publications match your search.</p>
+  <div class="pub-footer"><a href="https://scholar.google.com/citations?user=O00YcPEAAAAJ&amp;hl=en" target="_blank" rel="noopener">View my Google Scholar profile</a><span id="pub-count" aria-live="polite">7 publications</span><span id="copy-status" class="sr-only" aria-live="polite"></span></div>
+</section>
+<section class="software section" id="software"><div class="wrap">
+  <div class="section-head"><div><h2>Software &amp; <em>models.</em></h2></div><p>Explore the artifacts behind my research, including a released model and reproducible schema matching code.</p></div>
+  <div class="software-grid">
+    <article class="tool-card"><div class="tool-mark model-mark" aria-hidden="true">T</div><div><h3>TABERTA model</h3><p>Pre-trained and fine-tuned table representations for dataset discovery.</p><a href="https://huggingface.co/EnasKhwaileh/TABERTA" target="_blank" rel="noopener">Hugging Face model ↗</a></div></article>
+    <article class="tool-card"><div class="tool-mark code-mark" aria-hidden="true">R</div><div><h3>RACT research artifact</h3><p>Collaborative repository with schema graphs, annotated matches, experiments and the learning pipeline.</p><a href="https://github.com/leotraeg/RACT" target="_blank" rel="noopener">GitHub repository ↗</a></div></article>
+  </div>
+  <a class="more-code" href="https://github.com/enaskhwaileh" target="_blank" rel="noopener">Explore my GitHub profile ↗</a>
+</div></section>
+<section class="journey section wrap" id="journey">
+  <div class="section-head"><div><h2>A connected <em>journey.</em></h2></div><p>My earlier work in communication systems and language understanding informs my present research and the AI systems I want to build next.</p></div>
+  <div class="journey-track">
+    <div class="track-line" aria-hidden="true"></div>
+    <article class="stage"><div class="stage-node violet"><span></span></div><p class="stage-time">2019 – 2020</p><h3>Foundations</h3><p>Explored semantic similarity, natural language processing and communication systems through early research and publications.</p><a href="#publications" data-filter-jump="early">Early publications</a></article>
+    <article class="stage"><div class="stage-node blue"><span></span></div><p class="stage-time">2021 – 2026</p><h3>Deepening the work</h3><p>Doctoral research in Data Intensive Systems at Utrecht University: dataset discovery, structured data and schema matching, alongside teaching and supervision.</p><a href="#teaching">Teaching & supervision</a></article>
+    <article class="stage"><div class="stage-node indigo"><span></span></div><p class="stage-time">Now</p><h3>Connecting the ideas</h3><p>Thesis submitted; developing a unified dataset discovery system grounded in semantic, structural and intention-aware retrieval.</p><a href="#research">Current research</a></article>
+    <article class="stage future"><div class="stage-node gold"><span></span></div><p class="stage-time">Next</p><h3>Building forward</h3><p>Open to research collaborations and opportunities to build reliable, human-centred AI and data systems.</p><a href="#contact">Start a conversation</a></article>
+  </div>
+</section>
+<section class="teaching section" id="teaching">
+  <div class="wrap teaching-layout">
+    <div><p class="eyebrow"><span class="dot-shape"></span> Beyond research</p><h2>Teaching &amp;<br><em>supervision.</em></h2><p class="teaching-intro">Teaching and supervising students have been an essential part of my time at Utrecht University.</p><p class="teaching-intro">I enjoy making complex ideas approachable and supporting students as they learn to build and question their own solutions.</p></div>
+    <div class="teaching-list">
+      <details open><summary><span>2025–2026</span><b>Applied Data Science, Databases & introductory projects</b></summary><p>Block 4: Master's thesis supervision · Block 3: Database course teaching supervision · Block 2: First-year computer science project supervision.</p></details>
+      <details><summary><span>2024–2025</span><b>Master's thesis & undergraduate supervision</b></summary><p>Block 4: Applied Data Science MSc thesis supervision · Block 3: Database course · Block 2: Introductory projects (20 students).</p></details>
+      <details><summary><span>2023–2024</span><b>Data wrangling, databases & projects</b></summary><p>Block 4: Three MSc thesis students · Block 3: Database course · Block 2: Introductory projects (20 students) · Block 1: Data Wrangling teaching assistant.</p></details>
+      <details><summary><span>2022–2023</span><b>Applied Data Science & computer science</b></summary><p>Block 4: Three MSc thesis students · Block 3: Database course · Block 2: Introductory projects (20 students) · Block 1: Data Wrangling teaching assistant.</p></details>
+      <details><summary><span>2021–2022</span><b>Data wrangling, databases & game technology</b></summary><p>Block 4: Three MSc thesis students · Block 3: Database course · Block 2: Game Technology project supervision (20 students) · Block 1: Data Wrangling teaching assistant.</p></details>
+    </div>
+  </div>
+</section>
+<section class="section skills wrap" id="skills">
+  <div class="section-head"><div><p class="eyebrow"><span class="dot-shape"></span> What I bring</p><h2>Technical <em>expertise.</em></h2></div><p>Bringing research, engineering and real-world data together.</p></div>
+  <div class="skill-grid">
+    <article><span class="skill-symbol">✳</span><h3>Machine learning & NLP</h3><p>Python, PyTorch, TensorFlow, scikit-learn, BERT, Sentence-BERT, GPT, vector representations</p></article>
+    <article><span class="skill-symbol">⬡</span><h3>Data management & retrieval</h3><p>SQL, Oracle, PostgreSQL, MongoDB, Neo4j, Qdrant, pgvector, Chroma, relational AI</p></article>
+    <article><span class="skill-symbol">◉</span><h3>Software & data engineering</h3><p>Python, pandas, NumPy, Git, automated testing, data pipelines, HTML, CSS and JavaScript</p></article>
+  </div>
+</section>
+<section class="contact section" id="contact"><div class="wrap contact-inner"><div><p class="eyebrow"><span class="dot-shape"></span> The next chapter</p><h2>Let's build<br><em>something meaningful.</em></h2><p>I'm open to research collaborations, postdoctoral opportunities, applied AI and data engineering roles. Let's explore what we can create together.</p><div class="hero-actions"><a class="button primary" href="mailto:e.t.k.khwaileh@uu.nl">Email me</a><a class="button secondary" href="https://www.linkedin.com/in/enaskhwaileh/" target="_blank" rel="noopener">Connect on LinkedIn</a></div></div><div class="honeycomb" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Enas <b>Khwaileh</b></span></a><span>© 2027 Enas Khwaileh</span><a href="#home">Back to top ↑</a></div></footer>
+<dialog id="cv-dialog"><form method="dialog" class="cv-form"><div class="cv-head"><h2>Enas Khwaileh — CV</h2><button class="close" value="cancel" aria-label="Close CV builder">×</button></div><p>Select the sections of my profile you would like to include in a printable CV.</p><div class="cv-options"><label><input type="checkbox" value="profile" checked> Profile</label><label><input type="checkbox" value="journey" checked> Career journey</label><label><input type="checkbox" value="research" checked> Research & projects</label><label><input type="checkbox" value="publications" checked> Publications</label><label><input type="checkbox" value="teaching" checked> Teaching</label><label><input type="checkbox" value="skills" checked> Skills</label><label><input type="checkbox" value="photo"> Include portrait</label></div><button type="button" class="button primary" id="cv-print">Print / Save PDF</button></form></dialog>
+<section id="print-cv" aria-hidden="true"></section>
+<script src="assets/portfolio-v2/main.js"></script>
+</body></html>
