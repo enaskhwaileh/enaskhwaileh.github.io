@@ -1,0 +1,62 @@
+/* The journal shares the portfolio's typography and signature. */
+.blog-page{min-height:100vh;display:flex;flex-direction:column}
+.blog-page main{flex:1}
+.blog-page .navlinks a.active{color:var(--violet)}
+.journal-hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 86% 30%,#443278 0%,transparent 50%),linear-gradient(115deg,#171636,#202051 70%,#1b285f);color:#fff}
+.journal-hero-inner{min-height:320px;display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:40px;padding-block:60px 48px;position:relative}
+.journal-eyebrow{font-size:12px;letter-spacing:.15em;font-weight:700;color:#e9bf56;text-transform:uppercase;margin-bottom:20px}
+.journal-hero h1{font-size:clamp(54px,7vw,100px);line-height:.98;letter-spacing:-.055em}
+.journal-hero h1 em{color:#c6a9fb}
+.journal-intro{font-size:clamp(16px,1.8vw,20px);color:#d9d4ef;line-height:1.6;margin-top:22px;max-width:530px}
+.journal-art{position:relative;width:min(310px,100%);aspect-ratio:1;margin:auto;display:grid;place-items:center;isolation:isolate}
+.journal-art i{position:absolute;width:82%;height:70%;border:1.5px solid #ba9de8;border-radius:49% 51% 47% 53%;transform:rotate(-25deg);box-shadow:0 0 25px #b395df14}
+.journal-art i:nth-child(2){border-color:#91b8ed;transform:rotate(38deg);width:80%;height:74%}
+.journal-art i:nth-child(3){border-color:#e9bf56;transform:rotate(92deg);width:82%;height:73%}
+.journal-art span{width:53%;aspect-ratio:1;border:1px solid #c8b7ed42;border-radius:50%;box-shadow:0 0 0 18px #e1d3ff0b,0 0 0 38px #e1d3ff07;position:relative}
+.journal-art span:after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:#f7d983;top:17%;right:3%;box-shadow:0 0 18px #f4d781}
+.journal-signature{border-top:1px solid #ffffff24;display:flex;align-items:center;gap:11px;padding-block:15px 20px;font-family:var(--serif);font-size:17px;color:#e3daf8}
+.journal-archive{padding-block:58px 96px;max-width:1000px}
+.archive-top{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.archive-top h2{font-size:clamp(33px,4.4vw,47px)}
+.blog-search{display:grid;gap:4px;font-size:12px;font-weight:650;color:var(--muted)}
+.blog-search input{appearance:none;padding:9px 13px;border:1px solid var(--line);border-radius:5px;background:white;color:var(--ink);font-weight:400;font-size:14px;min-width:220px}
+.blog-card{display:grid;grid-template-columns:155px 1fr;gap:30px;border-bottom:1px solid var(--line);padding-block:32px}
+.blog-card time,.entry-header time{font-weight:700;color:var(--violet);font-size:13px;letter-spacing:.035em}
+.blog-card h2{font-size:clamp(27px,3.8vw,37px);line-height:1.12;letter-spacing:-.035em}
+.blog-card h2 a:hover{color:var(--violet)}
+.blog-card p{color:var(--muted);max-width:690px;margin-top:13px;overflow-wrap:anywhere}
+.read-entry{display:inline-flex;gap:6px;align-items:center;color:var(--violet);font-weight:700;font-size:14px;margin-top:16px;border-bottom:1px solid #c8b4e6}
+.read-entry:hover{border-color:var(--violet)}
+.blog-empty-state{display:flex;align-items:center;gap:22px;padding:38px 0;color:var(--muted)}
+.blog-empty-state h3{font-family:var(--serif);font-size:25px;color:var(--ink);font-weight:400;margin-bottom:5px}
+.empty-knot{display:grid;place-items:center;width:68px;height:68px;background:var(--lavender);border-radius:50%;flex:none}
+.blog-empty{padding-block:25px;color:var(--muted)}
+.entry-width{width:calc(100% - 48px);max-width:760px;margin-inline:auto}
+.entry-header{background:linear-gradient(120deg,#f3eefb,#f9f8ff);padding-block:45px 50px;border-bottom:1px solid var(--line)}
+.entry-back{display:block;color:var(--violet);font-weight:650;font-size:14px;margin-bottom:35px}
+.entry-header time{display:block;margin-bottom:15px}
+.entry-header h1{font-size:clamp(42px,6.6vw,72px);line-height:1.06;overflow-wrap:anywhere}
+.entry-byline{display:flex;align-items:center;gap:11px;color:var(--muted);font-size:14px;margin-top:25px}
+.entry-byline img{border-radius:50%;object-fit:cover}
+.entry-content{font-size:18px;line-height:1.84;padding-block:42px 32px;overflow-wrap:anywhere}
+.entry-content p,.entry-content ul,.entry-content ol,.entry-content blockquote,.entry-content pre,.entry-content table,.entry-content figure{margin:0 0 1.25em}
+.entry-content h2,.entry-content h3,.entry-content h4{margin:1.65em 0 .6em;line-height:1.25;color:var(--ink)}
+.entry-content h2{font-size:32px}.entry-content h3{font-size:24px}
+.entry-content a{color:var(--violet);text-decoration:underline;text-underline-offset:3px}
+.entry-content blockquote{border-left:3px solid #b397d5;padding:0 0 0 1em;color:var(--muted);font-style:italic}
+.entry-content pre{padding:18px;background:#eeeaf6;border-radius:8px;overflow-x:auto;font-size:14px;line-height:1.6}
+.entry-content code{font-size:.87em;background:#eeeaf6;border-radius:3px;padding:.1em .2em}
+.entry-content pre code{padding:0;background:transparent}
+.entry-content img{max-width:100%;height:auto;border-radius:5px}
+.entry-content table{border-collapse:collapse;display:block;max-width:100%;overflow-x:auto}
+.entry-content th,.entry-content td{padding:.5em .75em;border:1px solid var(--line);text-align:left}
+.entry-content hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+.entry-content figcaption{font-size:14px;color:var(--muted)}
+.entry-end{padding-block:20px 70px;border-top:1px solid var(--line)}
+.entry-signature{display:flex;align-items:center;gap:11px;color:var(--violet);font-family:var(--serif);font-size:18px}
+.entry-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.entry-nav a{border:1px solid var(--line);padding:17px;border-radius:5px;font-weight:650;overflow-wrap:anywhere}
+.entry-nav a:hover{border-color:var(--violet)}
+.entry-nav small{display:block;color:var(--muted);font-size:12px;margin-bottom:7px}
+.blog-page [hidden]{display:none!important}
+@media(max-width:790px){.journal-hero-inner{grid-template-columns:1fr;gap:12px;min-height:auto;padding-block:38px 20px}.journal-art{width:160px;margin:0 auto}.journal-hero h1{font-size:clamp(48px,10.5vw,70px)}.journal-archive{padding-block:39px 65px}.archive-top{gap:16px;flex-wrap:wrap}.blog-card{grid-template-columns:1fr;gap:7px;padding-block:25px}.blog-search{width:100%}.blog-search input{width:100%;min-width:0}.entry-header{padding-block:29px 35px}.entry-content{font-size:17px;padding-block:30px}.entry-nav{grid-template-columns:1fr}.journal-signature{font-size:16px}}
